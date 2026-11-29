@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:36:55.640Z",
+  "updatedAt": "2026-11-29T13:37:39.373Z",
   "files": [
     {
       "id": "file-1789110789988-137-i7u9ug3gj",
@@ -1099,6 +1099,71 @@
       },
       "source": "divar",
       "updatedAt": "2026-11-29T13:36:53.717Z"
+    },
+    {
+      "id": "file-1795959457591-beda9fd99a22f85466098130",
+      "code": 1102,
+      "type": "landlord",
+      "status": "active",
+      "title": "آپارتمان · 75 متر · 2 خواب · بومهن",
+      "data": {
+        "code": 1102,
+        "propertyType": "apartment",
+        "area": 75,
+        "rooms": 2,
+        "year": 1398,
+        "location": "بومهن، خ حق وردیان",
+        "unitFloor": "1",
+        "totalFloors": 0,
+        "salePrice": 0,
+        "currentDeposit": 0,
+        "currentRent": 0,
+        "suggestedDeposit": 600000000,
+        "suggestedRent": 0,
+        "capital": 0,
+        "tenantDeposit": 0,
+        "tenantRent": 0,
+        "familySize": 0,
+        "amenities": [
+          "elevator",
+          "parking",
+          "storage"
+        ],
+        "divarDescription": "مورد اجاره تخلیه کامل \n\nدر بهترین لوکیشن \n\n\nنزدیک بازار و بازار اصلی \n\nدارای پارکینک وانباری \nدوخواب",
+        "divarImages": [
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/nUGguqriTgw8fX88S2VnrQ/59c8e475-8e7a-4f03-bfd1-4f5585a0c360.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/jj7MZiCNNMqCczRLeBd56w/9e994e6a-4d22-4343-8d74-83e23479f035.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/hnrpwOk-9tM0_Ddv9AzZww/43bec7e5-13da-4192-b1ff-2c8468f3370c.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/zgzqqEy0rC4ysN_tG2oUvA/22ddfc0a-6e55-484a-b93a-275b21851a37.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/hXn0sUC8LB_CrleLQ2vctQ/43a336d4-eda9-4a4d-9d72-a6e926b0b05d.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/SSYl9hnUjwnQSQOqf_35dg/338d8882-6488-4856-b9e8-b86ea242fc77.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/iL3hrfn87YvcDvSMg0xd3w/4c32e218-6fc4-4e8f-830c-7c84217a59fc.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/CDwEu631owyM50aIdM_Glg/a5600a59-8e7e-43fc-864a-460e7af40d2a.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/ISknHcZigOvN3EU77UofYg/9ff34a4c-574b-4ad9-9d34-319306042647.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/9Eba-YyoqeYz-asCCz85VQ/83f5734e-4cf4-43a4-a523-cc9cabba774c.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/-kyYGyVdaTC4foD5uEN2pA/77f1a382-2fb3-4c34-bf68-6f16a3d6890c.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/QgiOVZx6q9NMGTwZXQ1jig/a874f44d-9fc1-4932-a381-a681f6fa99c4.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/RUsF3pYf3_hK2hbONf2pSw/52b67df1-ff5a-4a49-b4f0-eb746e243c42.webp",
+          "https://mapimage.divarcdn.com/v8/mapimage?encrypted_data=MTIzNDU2Nzg5MTIzXH277KMCyqzuQk7Au1lYNfpL7ywLK6XYUJJ0HY1x6LuLHw=="
+        ],
+        "divarAttributes": {
+          "متراژ": "۷۵",
+          "ساخت": "۱۳۹۸",
+          "اتاق": "۲",
+          "تصویر‌ها برای همین ملک است؟": "بله",
+          "ودیعه": "‏۶۰۰,۰۰۰,۰۰۰ تومان",
+          "اجارهٔ ماهانه": "رایگان",
+          "ودیعه و اجاره": "غیر قابل تبدیل",
+          "طبقه": "۱",
+          "آسانسور": true,
+          "پارکینگ": true,
+          "انباری": true
+        },
+        "notes": "مورد اجاره تخلیه کامل در بهترین لوکیشن نزدیک بازار و بازار اصلی دارای پارکینک وانباری دوخواب",
+        "yearBuilt": 1398
+      },
+      "source": "divar",
+      "updatedAt": "2026-11-29T13:37:37.591Z"
     }
   ]
 }
