@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:37:39.373Z",
+  "updatedAt": "2026-11-29T13:38:17.228Z",
   "files": [
     {
       "id": "file-1789110789988-137-i7u9ug3gj",
@@ -1164,6 +1164,52 @@
       },
       "source": "divar",
       "updatedAt": "2026-11-29T13:37:37.591Z"
+    },
+    {
+      "id": "file-1795959495336-d3b9c9dc8b1df36feb804e49",
+      "code": 1103,
+      "type": "landlord",
+      "status": "active",
+      "title": "آپارتمان · 55 متر · 1 خواب · بومهن",
+      "data": {
+        "code": 1103,
+        "propertyType": "apartment",
+        "area": 55,
+        "rooms": 1,
+        "year": 1390,
+        "location": "بومهن، خ شهدای بومهن",
+        "unitFloor": "1",
+        "totalFloors": 0,
+        "salePrice": 0,
+        "currentDeposit": 0,
+        "currentRent": 0,
+        "suggestedDeposit": 100000000,
+        "suggestedRent": 12000000,
+        "capital": 0,
+        "tenantDeposit": 0,
+        "tenantRent": 0,
+        "familySize": 0,
+        "amenities": [],
+        "divarDescription": "_موقعیت عالی\nفقط تماس پاسخگو هستم .",
+        "divarImages": [
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/imQxC77DlKBSn7dNpCezkg/99388e99-cfdf-4f0f-844a-68a7bbd61f94.webp",
+          "https://mapimage.divarcdn.com/v8/mapimage?encrypted_data=MTIzNDU2Nzg5MTIzXE9lklP0yqzuQpl6hi2HNfpLVaxgseWs_AjC7Y_aHYjzrQ==&is_nearby=true"
+        ],
+        "divarAttributes": {
+          "متراژ": "۵۵",
+          "ساخت": "۱۳۹۰",
+          "اتاق": "۱",
+          "تصویر‌ها برای همین ملک است؟": "خیر",
+          "طبقه": "۱",
+          "آسانسور ندارد": false,
+          "پارکینگ ندارد": false,
+          "انباری ندارد": false
+        },
+        "notes": "_موقعیت عالی\nفقط تماس پاسخگو هستم .",
+        "yearBuilt": 1390
+      },
+      "source": "divar",
+      "updatedAt": "2026-11-29T13:38:15.336Z"
     }
   ]
 }
