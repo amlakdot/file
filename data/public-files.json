@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:33:17.486Z",
+  "updatedAt": "2026-11-29T13:33:58.948Z",
   "files": [
     {
       "id": "file-1789110789988-137-i7u9ug3gj",
@@ -822,6 +822,61 @@
       },
       "source": "divar",
       "updatedAt": "2026-11-29T13:33:15.596Z"
+    },
+    {
+      "id": "file-1795959236938-5d5e3778f6c909b68ce1fee4",
+      "code": 1097,
+      "type": "landlord",
+      "status": "active",
+      "title": "آپارتمان · 110 متر · 2 خواب · بومهن",
+      "data": {
+        "code": 1097,
+        "propertyType": "apartment",
+        "area": 110,
+        "rooms": 2,
+        "year": 1400,
+        "location": "بومهن، خ حق وردیان",
+        "unitFloor": "1",
+        "totalFloors": 0,
+        "salePrice": 0,
+        "currentDeposit": 0,
+        "currentRent": 0,
+        "suggestedDeposit": 650000000,
+        "suggestedRent": 1000,
+        "capital": 0,
+        "tenantDeposit": 0,
+        "tenantRent": 0,
+        "familySize": 0,
+        "amenities": [
+          "storage"
+        ],
+        "divarDescription": "۱۱۰متر \n۲خواب\nطبقه اول",
+        "divarImages": [
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/1_-prZ-YHfZyJGboisHDGw/dc0df074-dd20-4e1b-8fe3-405c1a9f5836.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/4LL05xrMLE5-yUwyhK9IMw/4236d181-8504-4331-9022-df0447300ddc.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/RWedIs4HBrZQGKkESzONDg/2152cc62-d4cd-4f3b-a48c-dc2c3ff8ce40.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/EZN8rBw3LQFsn8roXfzYSw/0db2ffc3-e19b-4337-a41d-55d532f87229.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/jCYNNmfRXb2VvwL5Ak-K_g/97baff62-6175-4a33-8078-dcd7579b3c8d.webp",
+          "https://mapimage.divarcdn.com/v8/mapimage?encrypted_data=MTIzNDU2Nzg5MTIzXHFyXQ6by6zuQsRQcCNcNfpLjo5yNZ82nyNA7XBha103wA=="
+        ],
+        "divarAttributes": {
+          "متراژ": "۱۱۰",
+          "ساخت": "۱۴۰۰",
+          "اتاق": "۲",
+          "تصویر‌ها برای همین ملک است؟": "بله",
+          "ودیعه": "‏۶۵۰,۰۰۰,۰۰۰ تومان",
+          "اجارهٔ ماهانه": "‏۱,۰۰۰ تومان",
+          "ودیعه و اجاره": "غیر قابل تبدیل",
+          "طبقه": "۱",
+          "آسانسور ندارد": false,
+          "پارکینگ ندارد": false,
+          "انباری": true
+        },
+        "notes": "110متر 2خواب\nطبقه اول",
+        "yearBuilt": 1400
+      },
+      "source": "divar",
+      "updatedAt": "2026-11-29T13:33:56.938Z"
     }
   ]
 }
