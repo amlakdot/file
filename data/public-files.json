@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:32:33.106Z",
+  "updatedAt": "2026-11-29T13:33:17.486Z",
   "files": [
     {
       "id": "file-1789110789988-137-i7u9ug3gj",
@@ -766,6 +766,62 @@
       },
       "source": "divar",
       "updatedAt": "2026-11-29T13:32:28.989Z"
+    },
+    {
+      "id": "file-1795959195596-6f87ae1cdde447f2f78879fa",
+      "code": 1096,
+      "type": "landlord",
+      "status": "active",
+      "title": "آپارتمان · 85 متر · 2 خواب · بومهن",
+      "data": {
+        "code": 1096,
+        "propertyType": "apartment",
+        "area": 85,
+        "rooms": 2,
+        "year": 1402,
+        "location": "بومهن، خ کولیوند",
+        "unitFloor": "3",
+        "totalFloors": 3,
+        "salePrice": 0,
+        "currentDeposit": 0,
+        "currentRent": 0,
+        "suggestedDeposit": 500000000,
+        "suggestedRent": 0,
+        "capital": 0,
+        "tenantDeposit": 0,
+        "tenantRent": 0,
+        "familySize": 0,
+        "amenities": [
+          "parking"
+        ],
+        "divarDescription": "خیابان حق وردیان خیابان کولیوند",
+        "divarImages": [
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/nhtlF-RcJxPl1LxsR9es6g/901407fe-f6ce-498f-8823-b26adaffb1a1.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/5JFvybDXxoXuEnB5MgB3cw/f3f49476-2409-4127-9f03-f032d0221045.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/D9-dueD-4L3YiyJy1qMvYA/0fc3d84b-9632-4760-9893-b5a40d4eb3ad.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/HfRh2s1b-qN6j2kNq7Tjdg/74d93c60-bcf8-4345-a8a1-dfc0bc53642a.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/S6M6HcCXHcvzlSKLNhnNkw/70cefeec-7cef-48ab-8278-4425c4fbf47d.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/nuUrKz2LozqADkQV2WSSEQ/17eb4ce1-029a-444f-a72d-9d536320fe02.webp",
+          "https://mapimage.divarcdn.com/v8/mapimage?encrypted_data=MTIzNDU2Nzg5MTIzXD1dosJgy6zuQhgNiI-ENfpLmXePQA-Lwr99Ds02kr_yPA=="
+        ],
+        "divarAttributes": {
+          "متراژ": "۸۵",
+          "ساخت": "۱۴۰۲",
+          "اتاق": "۲",
+          "تصویر‌ها برای همین ملک است؟": "بله",
+          "ودیعه": "‏۵۰۰,۰۰۰,۰۰۰ تومان",
+          "اجارهٔ ماهانه": "رایگان",
+          "ودیعه و اجاره": "غیر قابل تبدیل",
+          "طبقه": "۳ از ۳",
+          "آسانسور ندارد": false,
+          "پارکینگ": true,
+          "انباری ندارد": false
+        },
+        "notes": "خیابان حق وردیان خیابان کولیوند",
+        "yearBuilt": 1402
+      },
+      "source": "divar",
+      "updatedAt": "2026-11-29T13:33:15.596Z"
     }
   ]
 }
