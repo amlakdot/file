@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:29:39.204Z",
+  "updatedAt": "2026-11-29T13:30:32.622Z",
   "files": [
     {
       "id": "file-1789110789988-137-i7u9ug3gj",
@@ -582,6 +582,67 @@
       },
       "source": "divar",
       "updatedAt": "2026-11-29T13:29:36.719Z"
+    },
+    {
+      "id": "file-1795959030603-e0b95980c6f344b32572fd69",
+      "code": 1093,
+      "type": "landlord",
+      "status": "active",
+      "title": "آپارتمان · 75 متر · 2 خواب · بومهن",
+      "data": {
+        "code": 1093,
+        "propertyType": "apartment",
+        "area": 75,
+        "rooms": 2,
+        "year": 1388,
+        "location": "بومهن، خ فرهنگ",
+        "unitFloor": "4",
+        "totalFloors": 6,
+        "salePrice": 0,
+        "currentDeposit": 0,
+        "currentRent": 0,
+        "suggestedDeposit": 200000000,
+        "suggestedRent": 12000000,
+        "capital": 0,
+        "tenantDeposit": 0,
+        "tenantRent": 0,
+        "familySize": 0,
+        "amenities": [
+          "elevator",
+          "storage"
+        ],
+        "divarDescription": "آپارتمان ۷۵متری ۲خواب\nبازسازی شده \nکابینت ام دی اف\nکولر گازی\nبدون پارکینگ",
+        "divarImages": [
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/aPJGDxul1LP0AT6CrXNn6Q/c5708da2-fab7-45a2-9ccf-8e021ec15f54.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/rrrJpfqyyR2Ivf1-qUPFJw/cf8ce96f-39ab-4011-ab9e-a9d12fab5209.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/7vD0bSLbOQddRxS4-s2tOw/7a1ade67-491b-4375-9051-b1a8b9dea9f0.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/nyC0VvggpszRLg2SdEhq6A/afad8820-5fd1-425d-9038-a897ec31eb66.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/p8KHmp-yiZVh-KJXOmjGUw/c9849c78-450f-4884-8da9-4e32dae9738b.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/-aPtI8kazWFIAKwwtxC4yw/bbfbe9e1-48e4-497f-9d5c-6a3644f9fd7a.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/C8mKu2w7zMr_2G8aV-Xiog/e6dad9ee-f733-4cbf-b653-10ebc24e7382.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/rpeisTZn7pL9DuK_oAoFhA/d6e0a9ad-239c-483f-ab6c-14266f0ca849.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/KY2BDhMiepSN9mNb5fNFkg/0353e8cb-f739-4ea7-817d-1d826a7c898e.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/AW5XnLtD-jFma4xBDioQ7A/4e40d94f-333d-461a-aecb-10159452d951.webp",
+          "https://mapimage.divarcdn.com/v8/mapimage?encrypted_data=MTIzNDU2Nzg5MTIzXNKVRWq-zKzuQsNjT5zgNfpLHB89fcB6LKOCOo8a4DC9JQ=="
+        ],
+        "divarAttributes": {
+          "متراژ": "۷۵",
+          "ساخت": "۱۳۸۸",
+          "اتاق": "۲",
+          "تصویر‌ها برای همین ملک است؟": "بله",
+          "ودیعه": "‏۲۰۰,۰۰۰,۰۰۰ تومان",
+          "اجارهٔ ماهانه": "‏۱۲,۰۰۰,۰۰۰ تومان",
+          "ودیعه و اجاره": "غیر قابل تبدیل",
+          "طبقه": "۴ از ۶",
+          "آسانسور": true,
+          "پارکینگ ندارد": false,
+          "انباری": true
+        },
+        "notes": "آپارتمان 75متری 2خواب\nبازسازی شده کابینت ام دی اف\nکولر گازی\nبدون پارکینگ",
+        "yearBuilt": 1388
+      },
+      "source": "divar",
+      "updatedAt": "2026-11-29T13:30:30.603Z"
     }
   ]
 }
