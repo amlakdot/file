@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:35:24.642Z",
+  "updatedAt": "2026-11-29T13:36:16.927Z",
   "files": [
     {
       "id": "file-1789110789988-137-i7u9ug3gj",
@@ -985,6 +985,64 @@
       },
       "source": "divar",
       "updatedAt": "2026-11-29T13:35:21.948Z"
+    },
+    {
+      "id": "file-1795959375081-d05def21760117265943f6a0",
+      "code": 1100,
+      "type": "landlord",
+      "status": "active",
+      "title": "آپارتمان · 140 متر · 2 خواب · بومهن",
+      "data": {
+        "code": 1100,
+        "propertyType": "apartment",
+        "area": 140,
+        "rooms": 2,
+        "year": 1399,
+        "location": "بومهن، خ اصحابی ۳",
+        "unitFloor": "2",
+        "totalFloors": 0,
+        "salePrice": 0,
+        "currentDeposit": 0,
+        "currentRent": 0,
+        "suggestedDeposit": 550000000,
+        "suggestedRent": 6000000,
+        "capital": 0,
+        "tenantDeposit": 0,
+        "tenantRent": 0,
+        "familySize": 0,
+        "amenities": [
+          "storage"
+        ],
+        "divarDescription": "واحد نورگیر و تمیز تک واحدی  طبقه دوم",
+        "divarImages": [
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/RFeaYwxtFWQod8Ep6Wn8PA/4dfba2ed-3660-4224-bc4f-2f7442302e07.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/Y3bdGbqvSJfYsC31fXvtSg/44a30efd-4251-466e-8c28-2d4ef544aee9.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/UCgO228TXfmXusVeO6EPdQ/89ba583e-c629-401f-97f5-f38f14929399.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/mD6JgeAi23HZb-TZQ5nkYQ/4d502e08-e450-4878-bcfe-c830f621ee2c.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/Vk7MPv15kic_vgumWY7HMw/5d701204-2167-47e4-b1b2-0383122c2f5c.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/hqNGXct8PbBMCRIbWFWbnA/d329ee15-6c77-4788-a94c-5209bd6acded.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/JVN7Wv236xIwnV2HKR9Pdg/89e5b50a-4d82-4306-8bab-c63df59028cf.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/inTDoY_x3ZtvADc4zb_nfA/2563fbde-7c90-4046-9b58-98777f894fd3.webp",
+          "https://mapimage.divarcdn.com/v8/mapimage?encrypted_data=MTIzNDU2Nzg5MTIzXP5PpKrOy6zuQgQ22on8NfpLm8JUEPCjVUy5YSWqOvKymg=="
+        ],
+        "divarAttributes": {
+          "متراژ": "۱۴۰",
+          "ساخت": "۱۳۹۹",
+          "اتاق": "۲",
+          "تصویر‌ها برای همین ملک است؟": "بله",
+          "ودیعه": "‏۵۵۰,۰۰۰,۰۰۰ تومان",
+          "اجارهٔ ماهانه": "‏۶,۰۰۰,۰۰۰ تومان",
+          "ودیعه و اجاره": "غیر قابل تبدیل",
+          "طبقه": "۲",
+          "آسانسور ندارد": false,
+          "پارکینگ ندارد": false,
+          "انباری": true
+        },
+        "notes": "واحد نورگیر و تمیز تک واحدی طبقه دوم",
+        "yearBuilt": 1399
+      },
+      "source": "divar",
+      "updatedAt": "2026-11-29T13:36:15.081Z"
     }
   ]
 }
