@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:34:38.591Z",
+  "updatedAt": "2026-11-29T13:35:24.642Z",
   "files": [
     {
       "id": "file-1789110789988-137-i7u9ug3gj",
@@ -931,6 +931,60 @@
       },
       "source": "divar",
       "updatedAt": "2026-11-29T13:34:35.077Z"
+    },
+    {
+      "id": "file-1795959321948-17e78f222fec3dbe09602787",
+      "code": 1099,
+      "type": "landlord",
+      "status": "active",
+      "title": "باغ · 60 متر · 1 خواب · بومهن",
+      "data": {
+        "code": 1099,
+        "propertyType": "garden",
+        "area": 60,
+        "rooms": 1,
+        "year": 1401,
+        "location": "بومهن، خ حیدری",
+        "unitFloor": "4",
+        "totalFloors": 6,
+        "salePrice": 0,
+        "currentDeposit": 0,
+        "currentRent": 0,
+        "suggestedDeposit": 200000000,
+        "suggestedRent": 15500000,
+        "capital": 0,
+        "tenantDeposit": 0,
+        "tenantRent": 0,
+        "familySize": 0,
+        "amenities": [
+          "elevator",
+          "parking",
+          "storage"
+        ],
+        "divarDescription": "طبقه ۴ . با پارکینگ و انباری . ۳ساله. دارای کمد دیواری \nگاز رومیزی",
+        "divarImages": [
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/f27gIPUHvUVti_FiAS1S_g/76697468-fd8f-43f1-9081-a83cf200e52a.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/dOhmbn7VeOu_ZPPFKxeeAw/bd60af89-dd4f-49c7-82bc-1a773f12b473.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/Z3d-R8b1U9haKn2QuG7Yuw/b3904da0-7d8f-42d6-bf31-f74957686b0f.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/8-dET2Q1V1ykcla0Me8_0A/652a899b-2d52-4739-bf1f-d66bcd30c741.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/ZV723SBM8PgTBxqoGjJ_Cw/b3e409f7-e9d7-4ddd-8f92-d208055eda49.webp",
+          "https://mapimage.divarcdn.com/v8/mapimage?encrypted_data=MTIzNDU2Nzg5MTIzXKfQVtlHyqzuQgSXA54TNfpLC98vktZgWUR9AYeX-57Crw=="
+        ],
+        "divarAttributes": {
+          "متراژ": "۶۰",
+          "ساخت": "۱۴۰۱",
+          "اتاق": "۱",
+          "تصویر‌ها برای همین ملک است؟": "بله",
+          "طبقه": "۴ از ۶",
+          "آسانسور": true,
+          "پارکینگ": true,
+          "انباری": true
+        },
+        "notes": "طبقه 4 . با پارکینگ و انباری . 3ساله. دارای کمد دیواری گاز رومیزی",
+        "yearBuilt": 1401
+      },
+      "source": "divar",
+      "updatedAt": "2026-11-29T13:35:21.948Z"
     }
   ]
 }
