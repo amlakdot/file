@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:30:32.622Z",
+  "updatedAt": "2026-11-29T13:31:50.678Z",
   "files": [
     {
       "id": "file-1789110789988-137-i7u9ug3gj",
@@ -643,6 +643,72 @@
       },
       "source": "divar",
       "updatedAt": "2026-11-29T13:30:30.603Z"
+    },
+    {
+      "id": "file-1795959108780-18b79ca87b9bd68ecc8d10d9",
+      "code": 1094,
+      "type": "landlord",
+      "status": "active",
+      "title": "آپارتمان · 130 متر · 3 خواب · بومهن",
+      "data": {
+        "code": 1094,
+        "propertyType": "apartment",
+        "area": 130,
+        "rooms": 3,
+        "year": 1405,
+        "location": "بومهن، خ فرهنگ ۳",
+        "unitFloor": "4",
+        "totalFloors": 12,
+        "salePrice": 0,
+        "currentDeposit": 0,
+        "currentRent": 0,
+        "suggestedDeposit": 1500000000,
+        "suggestedRent": 10000,
+        "capital": 0,
+        "tenantDeposit": 0,
+        "tenantRent": 0,
+        "familySize": 0,
+        "amenities": [
+          "elevator",
+          "parking",
+          "storage"
+        ],
+        "divarDescription": "رهن کامل واحدهای ۱۳۰ متری قیمت ۱۵۰۰ میلیارد تومان.\n و ۲۷۰ متری نوساز قیمت۳میلیارد تومان رهن کامل.\nسه خواب _دوخوابه مستر.\nامکانات  فول و تکمیل.",
+        "divarImages": [
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/0J2RP9DytWMfE2-zEvmF5A/dc61f0a2-3e42-4a61-ab0b-ac25789bc457.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/XeXKBqlk4o6mMWFjX63HYQ/681fd800-4853-43a8-be31-96641b04f2e1.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/kyUiF2qC0OKCFZ-DGoN5tg/4a4f5477-e9c5-4770-88b3-ba26bd9e8b7b.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/HISnQPRBcB4Fahohbf-xJg/ef2c17f0-3009-4696-8105-efbd7a96f690.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/vBx8nmCn-xQmuI5GK_aGrw/188eec3a-bebd-4212-9994-c608771b6365.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/xi8FLF4FWvzXRM9REMo3ag/8e0079d3-f3b7-4ef6-a303-171e36b20179.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/lXdrwe1DzLlIm7VAShxzBw/a1212f13-734e-4fcf-b239-c0337fbdabd5.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/cs37hxnqOSQBPr4Ypz-Rlw/8522e1d4-fecd-43a8-abd2-7132d454b77c.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/34p2eUpaBKVJfDPP3g1bng/7bc47d5e-13e3-450c-8ed5-616a7e3bda2c.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/dMPWyrRDViJ5QpRSgpmiUw/3e779dd2-f11a-4204-80c8-d4fd91ddb057.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/awMIzLS4kZj5ldalu5g7IA/960bb063-1f4c-46a1-babc-b3cda18881f3.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/9MZnOON_6Zy5DskUUVcvqg/a8226565-39a0-447a-b0f7-94944ab6e08d.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/II4fJamFIwDpcJIEKOcl-g/802651f0-4769-47c2-b245-fae36b2c3a7e.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/3rj-kehPsLmE2kErnZ50Fw/4a125ccf-6757-450a-bf50-156f1dfd8c9d.webp",
+          "https://mapimage.divarcdn.com/v8/mapimage?encrypted_data=MTIzNDU2Nzg5MTIzXBRHn_23zKzuQkvIXVKKNfpLQ-9de0SD50Ul4k6UkgxGMA=="
+        ],
+        "divarAttributes": {
+          "متراژ": "۱۳۰",
+          "ساخت": "۱۴۰۵",
+          "اتاق": "۳",
+          "تصویر‌ها برای همین ملک است؟": "بله",
+          "ودیعه": "‏۱,۵۰۰,۰۰۰,۰۰۰ تومان",
+          "اجارهٔ ماهانه": "‏۱۰,۰۰۰ تومان",
+          "ودیعه و اجاره": "غیر قابل تبدیل",
+          "طبقه": "۴ از ۱۲",
+          "آسانسور": true,
+          "پارکینگ": true,
+          "انباری": true
+        },
+        "notes": "رهن کامل واحدهای 130 متری قیمت 1500 میلیارد تومان. و 270 متری نوساز قیمت3میلیارد تومان رهن کامل.\nسه خواب _دوخوابه مستر.\nامکانات فول و تکمیل.",
+        "yearBuilt": 1405
+      },
+      "source": "divar",
+      "updatedAt": "2026-11-29T13:31:48.780Z"
     }
   ]
 }
