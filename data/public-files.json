@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:31:50.678Z",
+  "updatedAt": "2026-11-29T13:32:33.106Z",
   "files": [
     {
       "id": "file-1789110789988-137-i7u9ug3gj",
@@ -709,6 +709,63 @@
       },
       "source": "divar",
       "updatedAt": "2026-11-29T13:31:48.780Z"
+    },
+    {
+      "id": "file-1795959148989-8a2cebc9269de40785a2bbd9",
+      "code": 1095,
+      "type": "landlord",
+      "status": "active",
+      "title": "آپارتمان · 75 متر · 2 خواب · بومهن",
+      "data": {
+        "code": 1095,
+        "propertyType": "apartment",
+        "area": 75,
+        "rooms": 2,
+        "year": 1385,
+        "location": "بومهن",
+        "unitFloor": "3",
+        "totalFloors": 0,
+        "salePrice": 0,
+        "currentDeposit": 0,
+        "currentRent": 0,
+        "suggestedDeposit": 200000000,
+        "suggestedRent": 8000000,
+        "capital": 0,
+        "tenantDeposit": 0,
+        "tenantRent": 0,
+        "familySize": 0,
+        "amenities": [
+          "elevator",
+          "parking",
+          "storage"
+        ],
+        "divarDescription": "کابینت فلز\nبا پارکینگ\nتخلیه",
+        "divarImages": [
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/Eh0FClcnQVIPrXFgMYAzmw/762e973a-7e10-4446-b90d-c933a647a5cf.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/lWqaFPM_WhtqSMVL9yjc_Q/0b5a1b4f-6111-499f-b0cd-06ddcc1ebc3a.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/v5IOfQofTv94ES8qLXhv2Q/d6b2c296-c792-4d11-b7bd-4c941ad1ff11.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/RxoQtGCjou0wm_tPMeTm8Q/d9c195aa-b29f-4d2e-96c4-022580295f0a.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/xBMgrglofiAGFvKx1tpjTA/903b65d2-5a7c-4088-9be4-3e4fcf646736.webp",
+          "https://mapimage.divarcdn.com/v8/mapimage?encrypted_data=MTIzNDU2Nzg5MTIzXGMBT_GtzKzuQi9ucqC8NfpLIvY6A-M7-pJ4MbqsbA4mMQ=="
+        ],
+        "divarAttributes": {
+          "متراژ": "۷۵",
+          "ساخت": "۱۳۸۵",
+          "اتاق": "۲",
+          "تصویر‌ها برای همین ملک است؟": "بله",
+          "ودیعه": "‏۲۰۰,۰۰۰,۰۰۰ تومان",
+          "اجارهٔ ماهانه": "‏۸,۰۰۰,۰۰۰ تومان",
+          "ودیعه و اجاره": "غیر قابل تبدیل",
+          "طبقه": "۳",
+          "آسانسور": true,
+          "پارکینگ": true,
+          "انباری": true
+        },
+        "notes": "کابینت فلز\nبا پارکینگ\nتخلیه",
+        "yearBuilt": 1385
+      },
+      "source": "divar",
+      "updatedAt": "2026-11-29T13:32:28.989Z"
     }
   ]
 }
