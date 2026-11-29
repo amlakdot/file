@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:29:21.523Z",
+  "updatedAt": "2026-11-29T13:29:32.165Z",
   "files": [
     {
       "id": "file-1789110789988-137-i7u9ug3gj",
@@ -524,6 +524,64 @@
       },
       "source": "divar",
       "updatedAt": "2026-11-21T12:51:06.378Z"
+    },
+    {
+      "id": "file-1795958970011-b9940faef99285f020914917",
+      "code": 1092,
+      "type": "landlord",
+      "status": "active",
+      "title": "آپارتمان · 65 متر · 1 خواب · بومهن",
+      "data": {
+        "code": 1092,
+        "propertyType": "apartment",
+        "area": 65,
+        "rooms": 1,
+        "year": 1397,
+        "location": "بومهن، خ فرهنگ ۲",
+        "unitFloor": "7",
+        "totalFloors": 8,
+        "salePrice": 0,
+        "currentDeposit": 0,
+        "currentRent": 0,
+        "suggestedDeposit": 400000000,
+        "suggestedRent": 2000000,
+        "capital": 0,
+        "tenantDeposit": 0,
+        "tenantRent": 0,
+        "familySize": 0,
+        "amenities": [
+          "elevator",
+          "storage"
+        ],
+        "divarDescription": "واحد ۶۵متری خوش نقشه سالن مربع نور گیر از سع ور.کابینت گلاسه آشپزخونه سالن و اتاق خواب .تحت تا شو یک خواب .پکیج و کولر آبی داخل تراس فضای مناسب و آرام.آسانسورو انباری طبقه ۷",
+        "divarImages": [
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/WFsM5QeHY6Grjk-TLN1fGA/53f20895-35f7-4ea2-b2cc-9a902fc2f081.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/TmmjYpYKQ34Pi5AN4JVU_w/db448c54-dd93-4ba0-a937-4766987d2fc3.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/G05mAQiklfkfp32ZEuYeoQ/0dbffb2b-3d91-4710-8487-dbb39f158f11.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/LSx0Q_EtUVbgFsb5akFb5A/0cda6193-c3b5-4b09-8e15-271df05559ef.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/ToeiwDRy7aAYhy_QPeEopg/361c298e-5f5e-4c0a-a2d3-1301bb5f8960.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/stxdu3i5idvIlnX2J-3DEA/27a6ce52-2ca3-46d1-8eea-55dfd9ccb984.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/hhsMvBXuXL9ppOJ5Ww0U2Q/67ba71a0-c312-4199-8de2-27b61c40137a.webp",
+          "https://mapimage.divarcdn.com/v8/mapimage?encrypted_data=MTIzNDU2Nzg5MTIzXDuHbGmWzKzuQtGIbVmtNfpLakKJD5W6YE0QQDmXjFOqiA=="
+        ],
+        "divarAttributes": {
+          "متراژ": "۶۵",
+          "ساخت": "۱۳۹۷",
+          "اتاق": "۱",
+          "تصویر‌ها برای همین ملک است؟": "بله",
+          "ودیعه": "‏۴۰۰,۰۰۰,۰۰۰ تومان",
+          "اجارهٔ ماهانه": "‏۲,۰۰۰,۰۰۰ تومان",
+          "ودیعه و اجاره": "غیر قابل تبدیل",
+          "طبقه": "۷ از ۸",
+          "آسانسور": true,
+          "پارکینگ ندارد": false,
+          "انباری": true
+        },
+        "notes": "واحد 65متری خوش نقشه سالن مربع نور گیر از سع ور.کابینت گلاسه آشپزخونه سالن و اتاق خواب .تحت تا شو یک خواب .پکیج و کولر آبی داخل تراس فضای مناسب و آرام.آسانسورو انباری طبقه 7",
+        "yearBuilt": 1397
+      },
+      "source": "divar",
+      "updatedAt": "2026-11-29T13:29:30.011Z"
     }
   ]
 }
