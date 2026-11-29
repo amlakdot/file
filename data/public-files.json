@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:33:58.948Z",
+  "updatedAt": "2026-11-29T13:34:38.591Z",
   "files": [
     {
       "id": "file-1789110789988-137-i7u9ug3gj",
@@ -877,6 +877,60 @@
       },
       "source": "divar",
       "updatedAt": "2026-11-29T13:33:56.938Z"
+    },
+    {
+      "id": "file-1795959275078-2643b83fb7a2495c1608ca35",
+      "code": 1098,
+      "type": "landlord",
+      "status": "active",
+      "title": "آپارتمان · 55 متر · 1 خواب · بومهن",
+      "data": {
+        "code": 1098,
+        "propertyType": "apartment",
+        "area": 55,
+        "rooms": 1,
+        "year": 1390,
+        "location": "بومهن، خ حق وردیان",
+        "unitFloor": "1",
+        "totalFloors": 0,
+        "salePrice": 0,
+        "currentDeposit": 0,
+        "currentRent": 0,
+        "suggestedDeposit": 200000000,
+        "suggestedRent": 6000000,
+        "capital": 0,
+        "tenantDeposit": 0,
+        "tenantRent": 0,
+        "familySize": 0,
+        "amenities": [
+          "storage"
+        ],
+        "divarDescription": "اپارتمان‌۵۵متری‌خیابان‌حاج‌منصور‌‌کوچه‌نیایش‌یکم‌طبقه‌اول",
+        "divarImages": [
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/zZQjZKcp6mrkmJTcWYPotQ/9a28b309-61a3-469a-ba17-9dd82d438f34.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/Q_SbbjhIIcRO6sTfV3kWog/563d86e6-98bb-4ce7-a498-d7d259e84c1d.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/qQBjNB4oBUkQhmnRJkSatg/955a7571-7689-4972-bee1-8f94dca7f68a.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/0UlM2wmZoVGefAAAYJNsvA/a8ff9ef5-34b9-4d6b-b0f0-790fbd2e7337.webp",
+          "https://mapimage.divarcdn.com/v8/mapimage?encrypted_data=MTIzNDU2Nzg5MTIzXDFW5UOFy6zuQnwDfzpYNfpLJUDVi_s7I0ui217SApch1w=="
+        ],
+        "divarAttributes": {
+          "متراژ": "۵۵",
+          "ساخت": "۱۳۹۰",
+          "اتاق": "۱",
+          "تصویر‌ها برای همین ملک است؟": "بله",
+          "ودیعه": "‏۲۰۰,۰۰۰,۰۰۰ تومان",
+          "اجارهٔ ماهانه": "‏۶,۰۰۰,۰۰۰ تومان",
+          "ودیعه و اجاره": "غیر قابل تبدیل",
+          "طبقه": "۱",
+          "آسانسور ندارد": false,
+          "پارکینگ ندارد": false,
+          "انباری": true
+        },
+        "notes": "اپارتمان‌55متری‌خیابان‌حاج‌منصور‌‌کوچه‌نیایش‌یکم‌طبقه‌اول",
+        "yearBuilt": 1390
+      },
+      "source": "divar",
+      "updatedAt": "2026-11-29T13:34:35.077Z"
     }
   ]
 }
