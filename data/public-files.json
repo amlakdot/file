@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:38:17.228Z",
+  "updatedAt": "2026-11-29T13:45:56.206Z",
   "files": [
     {
       "id": "file-1789110789988-137-i7u9ug3gj",
@@ -1210,6 +1210,65 @@
       },
       "source": "divar",
       "updatedAt": "2026-11-29T13:38:15.336Z"
+    },
+    {
+      "id": "file-1795959954089-02da3bd8964b4e0b015e5bad",
+      "code": 1104,
+      "type": "landlord",
+      "status": "active",
+      "title": "آپارتمان · 60 متر · 1 خواب · بومهن",
+      "data": {
+        "code": 1104,
+        "propertyType": "apartment",
+        "area": 60,
+        "rooms": 1,
+        "year": 1390,
+        "location": "بومهن، خ ونوس",
+        "unitFloor": "4",
+        "totalFloors": 6,
+        "salePrice": 0,
+        "currentDeposit": 0,
+        "currentRent": 0,
+        "suggestedDeposit": 500000000,
+        "suggestedRent": 0,
+        "capital": 0,
+        "tenantDeposit": 0,
+        "tenantRent": 0,
+        "familySize": 0,
+        "amenities": [
+          "elevator",
+          "storage"
+        ],
+        "divarDescription": "واحد ۶۰ متری\nیک خواب\nکولر آبی\nگرمایشی شوفاژ \nفشار آب عالی\nطبقه ۴\nانباری \nآسانسور دارد\nپارکینگ نداره اما برای اجاره موجود هست \nسوالی بود در خدمتم خودم مالک هستم",
+        "divarImages": [
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/CZAoJG87aIcdrATtqvPLCg/3a41ea14-a10c-4b4a-aff6-e68616777a22.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/l1LFR-1gh0wjbN5gXL3Nbw/832399b1-d43d-4067-b1a5-44b4a154522e.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/kKmsljFZ9eQl38HRfHjhxA/08676935-df45-4787-abeb-b4c78a53a574.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/2BBspkKW9ocplEMGOtpdBg/b3a1c116-2c4e-473b-b045-d099a3a454e7.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/vthZ4RLG7aN6Ur8OqGZ2Hw/9b55b9b6-94a4-4efd-85e4-db4e9cdba29e.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/ukx-hcjczC7tQnaPaJNYGg/2517f11c-7695-40bb-8154-8e1afde5f69e.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/vOx8YZ49WYVsQUdAFYhmNg/1095a25e-5086-4114-9213-ba10f640a58c.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/tg8v89xmFh_KFNEI1XgExw/fbc17b75-4ff9-462a-8ee7-3360ce63acad.webp",
+          "https://mapimage.divarcdn.com/v8/mapimage?encrypted_data=MTIzNDU2Nzg5MTIzXFhooOmoy6zuQpRRCknUNvpLmzdZHYZgWllbHr-u4TFMyg==&is_nearby=true"
+        ],
+        "divarAttributes": {
+          "متراژ": "۶۰",
+          "ساخت": "۱۳۹۰",
+          "اتاق": "۱",
+          "تصویر‌ها برای همین ملک است؟": "بله",
+          "ودیعه": "‏۵۰۰,۰۰۰,۰۰۰ تومان",
+          "اجارهٔ ماهانه": "رایگان",
+          "ودیعه و اجاره": "غیر قابل تبدیل",
+          "طبقه": "۴ از ۶",
+          "آسانسور": true,
+          "پارکینگ ندارد": false,
+          "انباری": true
+        },
+        "notes": "واحد 60 متری\nیک خواب\nکولر آبی\nگرمایشی شوفاژ فشار آب عالی\nطبقه 4\nانباری آسانسور دارد\nپارکینگ نداره اما برای اجاره موجود هست سوالی بود در خدمتم خودم مالک هستم",
+        "yearBuilt": 1390
+      },
+      "source": "divar",
+      "updatedAt": "2026-11-29T13:45:54.074Z"
     }
   ]
 }
