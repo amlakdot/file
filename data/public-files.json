@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:36:16.927Z",
+  "updatedAt": "2026-11-29T13:36:55.640Z",
   "files": [
     {
       "id": "file-1789110789988-137-i7u9ug3gj",
@@ -1043,6 +1043,62 @@
       },
       "source": "divar",
       "updatedAt": "2026-11-29T13:36:15.081Z"
+    },
+    {
+      "id": "file-1795959413717-62e239e87db29651327291a4",
+      "code": 1101,
+      "type": "landlord",
+      "status": "active",
+      "title": "آپارتمان · 55 متر · 1 خواب · بومهن",
+      "data": {
+        "code": 1101,
+        "propertyType": "apartment",
+        "area": 55,
+        "rooms": 1,
+        "year": 1395,
+        "location": "بومهن، خ اصحابی",
+        "unitFloor": "1",
+        "totalFloors": 0,
+        "salePrice": 0,
+        "currentDeposit": 0,
+        "currentRent": 0,
+        "suggestedDeposit": 200000000,
+        "suggestedRent": 7500000,
+        "capital": 0,
+        "tenantDeposit": 0,
+        "tenantRent": 0,
+        "familySize": 0,
+        "amenities": [
+          "elevator",
+          "parking",
+          "storage"
+        ],
+        "divarDescription": "کف سرامیک\nکابینت ام دی آف\nپارکینگ \nفول امکانات\nاملاک کاج",
+        "divarImages": [
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/Ac9U0CUeAqhuvQL8093r6w/05467918-67eb-4a6e-ae35-225ca94ae55a.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/ZpGuUSFvTurTwcDNtjVnQQ/3de2fe8c-2f5e-4967-ace7-8731cbecaf6f.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/gIOQheg6_vp2uMes828mPg/64625fb3-519a-4acc-a8bd-eca72d049216.webp",
+          "https://s100.divarcdn.com/static/photo/neda/webp_post/fQ4ybweYvM4WCUbC_Y-t4w/ab951cab-c91d-4410-9814-2122891c0984.webp",
+          "https://mapimage.divarcdn.com/v8/mapimage?encrypted_data=MTIzNDU2Nzg5MTIzXMGgdwQry6zuQv70D7cqNPpLpx9zqO7qDJ_EKMUb8LtQaw=="
+        ],
+        "divarAttributes": {
+          "متراژ": "۵۵",
+          "ساخت": "۱۳۹۵",
+          "اتاق": "۱",
+          "تصویر‌ها برای همین ملک است؟": "بله",
+          "ودیعه": "‏۲۰۰,۰۰۰,۰۰۰ تومان",
+          "اجارهٔ ماهانه": "‏۷,۵۰۰,۰۰۰ تومان",
+          "ودیعه و اجاره": "غیر قابل تبدیل",
+          "طبقه": "۱",
+          "آسانسور": true,
+          "پارکینگ": true,
+          "انباری": true
+        },
+        "notes": "کف سرامیک\nکابینت ام دی آف\nپارکینگ فول امکانات\nاملاک کاج",
+        "yearBuilt": 1395
+      },
+      "source": "divar",
+      "updatedAt": "2026-11-29T13:36:53.717Z"
     }
   ]
 }
